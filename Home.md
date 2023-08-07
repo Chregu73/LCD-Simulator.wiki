@@ -1,8 +1,8 @@
 LCD-Simulator
 simuliert ein HD44780 Display. Grösse kann gewählt werden. Fernsteuerbar über Windows-Messages.
-Download: [LCD-Simulator](https://github.com/Chregu73/LCD-Simulator/wiki/lcd-sim.zip)
+Download: [LCD-Simulator](https://github.com/Chregu73/LCD-Simulator/lcd-sim.zip)
 
-
+![](https://github.com/Chregu73/LCD-Simulator/blob/master/lcd_klein.bmp)
 
 Das Programm kann normal mit Doppelklick gestartet werden. Oder in der Kommandozeile mit folgenden Parameter:
 1. = Display Typ (0...8) 0 = 16x1, 1 = 16x2, 2 = 16x4, 3 = 20x2, 4 = 20x4, 5 = 24x2, 6 = 24x4, 7 = 40x2, 8 = 40x4
